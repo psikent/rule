@@ -1,0 +1,7 @@
+# Muse 服务域名集
+# 2026-12-24 整理：Muse 主站/API/Auth/Gadgets、设备凭据、VM 连接、Meta 登录
+DOMAIN-SUFFIX,muse.ai
+DOMAIN,hatch-api.meta.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN,auth.meta.com
+DOMAIN,accountscenter.meta.com
