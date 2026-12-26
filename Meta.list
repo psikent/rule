@@ -1,0 +1,39 @@
+# Meta 公司域名集
+# 2026-12-26 整理：Facebook/Instagram/Threads/WhatsApp/Messenger/Meta/Oculus 核心域名
+# 参考 blackmatrix7 Facebook/Instagram 上游集，未收录仿冒/typosquat 长尾域名
+# muse.ai、hatch-api.meta.ai、auth.meta.com、accountscenter.meta.com 在 Muse.list，不重复收录
+# meta.com/meta.ai 只收主站精确域名，避免覆盖 Muse 登录域名
+# Facebook / Messenger
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbcdn.com
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,workplace.com
+# Instagram / Threads
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,threads.com
+# WhatsApp
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,wa.me
+# Meta / Oculus
+DOMAIN,meta.com
+DOMAIN,www.meta.com
+DOMAIN,meta.ai
+DOMAIN,www.meta.ai
+DOMAIN-SUFFIX,horizon.meta.com
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,metaquest.com
