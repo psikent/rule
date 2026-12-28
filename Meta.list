@@ -35,6 +35,7 @@ DOMAIN,www.meta.com
 DOMAIN,meta.ai
 DOMAIN,www.meta.ai
 DOMAIN-SUFFIX,horizon.meta.com
+DOMAIN-SUFFIX,graph.meta.com
 DOMAIN-SUFFIX,oculus.com
 DOMAIN-SUFFIX,metaquest.com
 # Muse
